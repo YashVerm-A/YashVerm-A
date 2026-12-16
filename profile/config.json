@@ -1,0 +1,95 @@
+{
+  "username": "YashVerm-A",
+  "name": "YASH",
+  "role": "AI/ML engineer building RAG systems, computer vision and on-premise AI tools",
+  "location": "Kanpur, India",
+  "photo": "profile/photo.jpg",
+  "about": [
+    {
+      "message": "building: TalentGPT, a RAG-based talent/resume assistant, and exposing it publicly",
+      "date": "2026-12-17"
+    },
+    {
+      "message": "learning this week: AWS cloud security and placement prep (DSA, system design)",
+      "date": "2026-12-15"
+    },
+    {
+      "message": "shipped last month: on-premise AI Meeting Intelligence System during my internship at HAL Transport Aircraft Division",
+      "date": "2026-11-12"
+    },
+    {
+      "message": "started: B.Tech CSE (AI & ML) at VIT Bhopal, 2023",
+      "date": "2023-08-01"
+    }
+  ],
+  "stack": [
+    "Python",
+    "PyTorch",
+    "TensorFlow",
+    "scikit-learn",
+    "OpenCV",
+    "LangChain",
+    "FastAPI",
+    "Node.js",
+    "React",
+    "MongoDB",
+    "SQL",
+    "Docker",
+    "AWS",
+    "Git",
+    "Linux",
+    "Pandas"
+  ],
+  "projects": [
+    {
+      "name": "TalentGPT",
+      "url": "https://github.com/YashVerm-A/TalentGPT--Interview-Assitant",
+      "description": "Agentic AI interview coach built with RAG, Express, FastAPI and FAISS",
+      "language": "JavaScript",
+      "tags": ["RAG", "FastAPI", "FAISS"]
+    },
+    {
+      "name": "FaceShield-AI",
+      "url": "https://github.com/YashVerm-A/FaceShield-AI",
+      "description": "Real-time face detection with OpenCV and privacy blur",
+      "language": "Python",
+      "tags": ["OpenCV", "Computer Vision", "Privacy"]
+    },
+    {
+      "name": "Vitality AI",
+      "url": "https://github.com/YashVerm-A/AI--Powered-Healthcare-App",
+      "description": "AI-powered mobile healthcare app focused on improving access and delivery",
+      "language": "Python",
+      "tags": ["AI", "Healthcare", "Mobile"]
+    },
+    {
+      "name": "BeamScope",
+      "url": "https://github.com/YashVerm-A/BeamScope",
+      "description": "Interactive beam analysis and load visualizer for structural engineers.",
+      "language": "Python",
+      "tags": ["Simulation", "Visualization", "Engineering"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "href": "https://github.com/YashVerm-A",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/yashverma-/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "href": "mailto:yashverma08vk18@gmail.com",
+      "icon": "mail"
+    },
+    {
+      "label": "Instagram",
+      "href": "https://www.instagram.com/yash_y217/",
+      "icon": "instagram"
+    }
+  ]
+}

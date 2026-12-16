@@ -1,0 +1,19 @@
+{
+  "name": "profile-cards",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Animated square-mosaic GitHub profile README cards rendered as standalone SVGs.",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "check": "node profile/check.mjs",
+    "preview": "node profile/preview.mjs --serve"
+  },
+  "dependencies": {
+    "fast-xml-parser": "5.12.1",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}
