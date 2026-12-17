@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats for YashVerm-A: 32 commits, 0 pull requests, 0 issues, 0 stars and 10 repos." width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Languages by share of public repo bytes: TypeScript 32.5%, JavaScript 29.0%, HTML 20.0%, CSS 16.0%, Other 2.5%." width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats for YashVerm-A: 33 commits, 0 pull requests, 0 issues, 0 stars and 10 repos." width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Languages by share of public repo bytes: JavaScript 32.3%, TypeScript 31.0%, HTML 19.0%, CSS 15.3%, Other 2.4%." width="49%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Contribution calendar for the last 12 months: 42 contributions, current streak 4 days, longest streak 4 days." width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Contribution calendar for the last 12 months: 43 contributions, current streak 5 days, longest streak 5 days." width="100%"></picture>
 </p>
 
 <p align="center">
