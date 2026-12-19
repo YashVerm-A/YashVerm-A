@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Contribution calendar for the last 12 months: 43 contributions, current streak 5 days, longest streak 5 days." width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Contribution calendar for the last 12 months: 43 contributions, current streak 0 days, longest streak 5 days." width="100%"></picture>
 </p>
 
 <p align="center">
